@@ -2,6 +2,8 @@
 
 Below is a sample code (which is Main.cpp). The sample code encodes given data to compact binary codes by LSH and Spherical Hashing, performs near neighbor search, and evaluates the accuracy.
 
+You need to refer "Parameters.h" to use your own data and settings. Note that you can comment out the last line in "Parameters.h" to disable parallelization which is enabled as default.
+
 	#include "BinaryHash.h"
 	#include "Evaluation.h"
 
