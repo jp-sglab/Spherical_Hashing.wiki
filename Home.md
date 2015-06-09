@@ -1,3 +1,7 @@
+## An example
+
+Below is a sample code (which is Main.cpp). The sample code encodes given data to compact binary codes by LSH and Spherical Hashing, performs near neighbor search, and evaluates the accuracy.
+
 	#include "BinaryHash.h"
 	#include "Evaluation.h"
 
